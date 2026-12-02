@@ -1,0 +1,7 @@
+.godot/
+.import/
+/build/
+/shots/
+/selftest_report.txt
+/_selftest_*.json*
+*.log
